@@ -23,7 +23,7 @@ export const manifest: IntegrationManifest = {
       required: false,
       placeholder: 'Optional API key',
       helpText: 'Only required if Maintainerr API authentication is enabled.',
-      docsUrl: 'https://github.com/jorenn92/Maintainerr',
+      docsUrl: 'https://docs.maintainerr.info/',
     },
   ],
   healthCheck: {
